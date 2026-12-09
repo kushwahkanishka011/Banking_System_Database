@@ -386,6 +386,25 @@ FROM ACCOUNTS
 GROUP BY BRANCHID
 ORDER BY TOTAL_BALANCE DESC LIMIT 1;
 
+-- Which branch handles most transaction?
+
+-- Account with max Transaction
+
+SELECT ACCOUNTID, COUNT(*) TOTAL_Transactions
+FROM TRANSACTIONS
+GROUP BY ACCOUNTID
+ORDER BY Total_transactions DESC LIMIT 1;
+
+-- Branch with Max Transactions
+
+SELECT BRANCHID
+FROM ACCOUNTS
+WHERE ACCOUNTID = 1003;
+  
+
+
+
+
 
 
 
